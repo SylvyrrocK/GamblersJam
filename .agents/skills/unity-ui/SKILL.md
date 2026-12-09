@@ -1,10 +1,12 @@
 ---
 name: unity-ui
-description: Implement or review menus, HUDs, shop screens, casino interfaces, pause and results UI.
+description: Build or review a Unity screen when the task concerns HUD state, menu navigation, pause and focus, or shop, casino, and results controls.
 ---
-# Unity UI workflow
-1. Read `AGENTS.md`, `Docs/ARCHITECTURE.md`, and `Docs/SCENE_SETUP.md`.
-2. Inspect the project's existing UI approach; use installed uGUI and TextMeshPro unless the project already establishes another choice.
-3. Keep presentation separate from game state. Invoke validated actions and observe state/events; UI must not mutate wallet/stats directly.
-4. Show costs/effects and disable unavailable actions; prevent duplicate submissions.
-5. Document scene/Inspector references and manual checks; do not claim wiring was done without Unity verification.
+
+# Unity UI
+
+Locate the screen or prefab, its state source, and the action the player can take. The [scene plan](../../../Docs/SCENE_SETUP.md) describes intended screens. Inspect the assets for actual wiring. Extend the existing UI approach, using uGUI and TextMeshPro for new screens that follow the project defaults.
+
+- **Opening and reopening.** Render current values on entry and subscribe while the view is active. Pair listener registration and removal so reopening handles each notification and click once.
+- **Purchases and wagers.** Show the cost, effect, and availability. Send the request to the transaction owner, suppress duplicate submissions while pending, and display the accepted or rejected result. An empty wallet must leave the route to the next arena available.
+- **Input.** Exercise pointer and navigation input supported by the screen's [action map](../../../Assets/Settings/InputSystem_Actions.inputactions). For a pause or modal change, close and reopen the screen, then verify gameplay input and focus after returning to play.
