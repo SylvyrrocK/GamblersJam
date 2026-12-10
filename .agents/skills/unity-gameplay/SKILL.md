@@ -1,10 +1,12 @@
 ---
 name: unity-gameplay
-description: Implement or review player control, weapons, projectiles, health, enemies, combat and physics in House of Overkill.
+description: Implement or assess arena combat when a change affects movement, aiming, firing, hit detection, enemies, spawning, or arena clear conditions.
 ---
-# Unity gameplay workflow
-1. Read root `AGENTS.md` and `Docs/ARCHITECTURE.md`; inspect existing gameplay components first.
-2. Separate input, weapon configuration, firing, projectile behavior, and damage application. Use configurable data and a shared damage contract when needed.
-3. Keep changes scoped; document Inspector wiring and scene/prefab setup without claiming it was performed.
-4. Check null references, event lifetimes, physics layers, and repeated-spawn performance.
-5. Report files, setup, manual test steps, and whether Unity compilation/play mode was verified.
+
+# Arena combat
+
+Trace the interaction from input or spawn trigger to the component that owns the outcome. The damage and spawning boundaries in the [architecture proposal](../../../Docs/ARCHITECTURE.md) are starting points. Check existing scripts and prefabs before selecting an API.
+
+- **Movement and aim.** Inspect the [input actions](../../../Assets/Settings/InputSystem_Actions.inputactions). The starter `Player/Look` mouse binding supplies pointer delta. Cursor aiming needs a screen position projected onto the arena plane. Stick aiming supplies a direction.
+- **Firing and hits.** Keep authored weapon tuning on the definition and mutable cooldowns on the firing instance. Trace a hit through the 2D layer, collider, target owner, and damage call. Account for multiple colliders and the weapon's intended piercing or repeat-hit behavior.
+- **Verification.** Exercise the changed interaction in Play Mode when available. For sustained fire, check projectile cleanup and repeated hits. For arena clear, check both the last live enemy while a spawn is pending and the final defeat after spawning finishes.
