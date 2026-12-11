@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4711354cff0ae8a4f9b093a5e9eab68c, type: 3}
+  m_Name: RoyalArsenal
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeDefinition
+  displayName: Royal Arsenal
+  description: +50% reach, +2 projectiles, +50% reload speed
+  rarity: 2
+  maxStacks: 1
+  modifiers:
+  - stat: 5
+    operation: 1
+    amount: 0.5
+    durationLevels: 0
+  - stat: 8
+    operation: 0
+    amount: 2
+    durationLevels: 0
+  - stat: 6
+    operation: 1
+    amount: 0.5
+    durationLevels: 0

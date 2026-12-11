@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 236dc4aca0578d04491b4bcc156ed5df, type: 3}
+  m_Name: MerchantCatalog
+  m_EditorClassIdentifier: Assembly-CSharp::MerchantCatalog
+  statOffers:
+  - upgrade: {fileID: 11400000, guid: 48bcb8300ceac7e4a86341f412daebc9, type: 2}
+    price: 25
+  - upgrade: {fileID: 11400000, guid: f1ddea1c5da8a67408b536f8a0a0e9a0, type: 2}
+    price: 25
+  - upgrade: {fileID: 11400000, guid: b4a177b539444b449beb2697ce94b583, type: 2}
+    price: 25
+  - upgrade: {fileID: 11400000, guid: ec0efd7b66489454bab9999154dd3499, type: 2}
+    price: 25
+  - upgrade: {fileID: 11400000, guid: fdab3a97cd1d73143be3b19b9450a7b5, type: 2}
+    price: 25
+  - upgrade: {fileID: 11400000, guid: fa93b5af1ac67814bba19c1c8d442ff9, type: 2}
+    price: 25
+  - upgrade: {fileID: 11400000, guid: 864674c6f8dc03b4f92026a154053699, type: 2}
+    price: 25
+  weaponOffer:
+    upgrade: {fileID: 11400000, guid: b5bbc2c4d4d34924dbe8700c6f05eb1b, type: 2}
+    price: 35

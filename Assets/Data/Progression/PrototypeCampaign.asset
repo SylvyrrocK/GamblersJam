@@ -1,0 +1,77 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 305339f41f3963f4f982436e95de836d, type: 3}
+  m_Name: PrototypeCampaign
+  m_EditorClassIdentifier: Assembly-CSharp::ArenaCampaign
+  levels:
+  - title: THE BUY-IN
+    enemyCount: 8
+    spawnInterval: 1
+    enemySpeed: 2.3
+    enemyHealth: 3
+    cashPerEnemy: 5
+    clearUpgrade: {fileID: 11400000, guid: 0d2e331af1a1805419f37cca9a4df158, type: 2}
+    enemyRoster:
+    - {fileID: 11400000, guid: cde53c48035c6a94f96287fc00d30f78, type: 2}
+    boss: {fileID: 0}
+  - title: DOUBLE DOWN
+    enemyCount: 10
+    spawnInterval: 0.8
+    enemySpeed: 2.7
+    enemyHealth: 4
+    cashPerEnemy: 6
+    clearUpgrade: {fileID: 0}
+    enemyRoster:
+    - {fileID: 11400000, guid: cde53c48035c6a94f96287fc00d30f78, type: 2}
+    - {fileID: 11400000, guid: cde53c48035c6a94f96287fc00d30f78, type: 2}
+    - {fileID: 11400000, guid: d3ebb545bae3a9249b28ca0f1f585fea, type: 2}
+    boss: {fileID: 0}
+  - title: LOADED DICE
+    enemyCount: 14
+    spawnInterval: 0.64
+    enemySpeed: 2.54
+    enemyHealth: 5
+    cashPerEnemy: 7
+    clearUpgrade: {fileID: 0}
+    enemyRoster:
+    - {fileID: 11400000, guid: cde53c48035c6a94f96287fc00d30f78, type: 2}
+    - {fileID: 11400000, guid: d3ebb545bae3a9249b28ca0f1f585fea, type: 2}
+    - {fileID: 11400000, guid: cde53c48035c6a94f96287fc00d30f78, type: 2}
+    - {fileID: 11400000, guid: 7f250ac5a256316449fadc1185107a0d, type: 2}
+    boss: {fileID: 0}
+  - title: HIGH STAKES
+    enemyCount: 18
+    spawnInterval: 0.56
+    enemySpeed: 2.6599998
+    enemyHealth: 6
+    cashPerEnemy: 8
+    clearUpgrade: {fileID: 0}
+    enemyRoster:
+    - {fileID: 11400000, guid: cde53c48035c6a94f96287fc00d30f78, type: 2}
+    - {fileID: 11400000, guid: d3ebb545bae3a9249b28ca0f1f585fea, type: 2}
+    - {fileID: 11400000, guid: cde53c48035c6a94f96287fc00d30f78, type: 2}
+    - {fileID: 11400000, guid: 7f250ac5a256316449fadc1185107a0d, type: 2}
+    boss: {fileID: 0}
+  - title: THE PIT BOSS
+    enemyCount: 9
+    spawnInterval: 1
+    enemySpeed: 2.78
+    enemyHealth: 7
+    cashPerEnemy: 9
+    clearUpgrade: {fileID: 0}
+    enemyRoster:
+    - {fileID: 11400000, guid: cde53c48035c6a94f96287fc00d30f78, type: 2}
+    - {fileID: 11400000, guid: d3ebb545bae3a9249b28ca0f1f585fea, type: 2}
+    - {fileID: 11400000, guid: cde53c48035c6a94f96287fc00d30f78, type: 2}
+    - {fileID: 11400000, guid: 7f250ac5a256316449fadc1185107a0d, type: 2}
+    boss: {fileID: 11400000, guid: e24075cefc1db4e40ba463f392058500, type: 2}
+  casinoScenePath: Assets/Scenes/CasinoHub.unity

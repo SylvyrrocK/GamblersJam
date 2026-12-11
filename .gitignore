@@ -39,6 +39,7 @@ crashlytics-build.properties
 ~UnityDirMonSyncFile~*
 
 # Asset Store and Plastic SCM generated files
+.plastic/
 Assets/AssetStoreTools/
 Assets/Plugins/PlasticSCM*
 

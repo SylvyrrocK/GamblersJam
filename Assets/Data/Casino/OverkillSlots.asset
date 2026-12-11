@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6319a915652675343a533fe79ae8385a, type: 3}
+  m_Name: OverkillSlots
+  m_EditorClassIdentifier: Assembly-CSharp::CasinoGameDefinition
+  displayName: OVERKILL SLOTS
+  stake: 5
+  revealSeconds: 1.5
+  outcomes:
+  - displayName: NO MATCH
+    reels: BAR  |  CHERRY  |  7
+    weight: 65
+    payout: 0
+    upgradePool: []
+  - displayName: PAIR
+    reels: CHERRY  |  CHERRY  |  BAR
+    weight: 20
+    payout: 5
+    upgradePool: []
+  - displayName: TRIPLE BAR
+    reels: BAR  |  BAR  |  BAR
+    weight: 10
+    payout: 15
+    upgradePool: []
+  - displayName: JACKPOT!
+    reels: 7  |  7  |  7
+    weight: 5
+    payout: 40
+    upgradePool:
+    - {fileID: 11400000, guid: 3c4be5f5b04c8224b8e3502fac88e3f5, type: 2}
+    - {fileID: 11400000, guid: 5d14b714b96afdf488bfbe45357e1baf, type: 2}
+    - {fileID: 11400000, guid: e0a7065e51e17bd4888b68b5d1e30f30, type: 2}
+    - {fileID: 11400000, guid: 402db54d05a58334c9c6b7f2cf92bd9a, type: 2}
+    - {fileID: 11400000, guid: 311650848860b9748a50acab650477a8, type: 2}
